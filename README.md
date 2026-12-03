@@ -31,7 +31,7 @@ Aplicativo feito em Ionic com Angular (usando NgModules) para a atividade avalia
 Precisa ter o Node.js (v20+) e o npm instalados.
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
+git clone https://github.com/cacodo/biblioteca-harry-potter-
 cd biblioteca-harry-potter
 npm install
 npm start
